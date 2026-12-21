@@ -1,0 +1,19 @@
+# Firebase credentials (NEVER commit this!)
+serviceAccountKey.json
+
+# Generated face encodings
+EncodeFile.p
+
+# Local student images (if private)
+Images/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
